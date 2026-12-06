@@ -4,11 +4,11 @@
     <title>DecisionBox (test)</title>
     <item>
       <title>Version 1.0.1 (3)</title>
-      <pubDate>Sun, 06 Dec 2026 15:58:14 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 16:22:00 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/decisionbox-io/decisionbox-app-releases/releases/download/v1.0.1-3-test/DecisionBox-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="C51+JABZoHX7V86Do3WJYf8xR0GVvXDYNCyesROsNWXeOwE+b+nV2OsaDUiAcaE/9aBct18J5oJpnw4SpwhhAw==" length="25004516" />
+      <enclosure url="https://github.com/decisionbox-io/decisionbox-app-releases/releases/download/v1.0.1-3/DecisionBox-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="8ViZvu9L4dSe0q0GSFNGn+cS278/+92WWe8r0YI5U5Vi2dpUyLU0uKH3irBe2NlzCGvNC51Yj3L+L7rTmYhADA==" length="25011802" />
     </item>
   </channel>
 </rss>
