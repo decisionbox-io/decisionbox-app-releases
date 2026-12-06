@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>DecisionBox</title>
+    <item>
+      <title>Version 1.0.0 (2)</title>
+      <pubDate>Sun, 06 Dec 2026 16:42:38 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/decisionbox-io/decisionbox-app-releases/releases/download/v1.0.0-2/DecisionBox-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="YN+ypvj+CV9nU2MPBjt5LXzpSQQaURsgsVYYL3z4Hrsy9YVYCHM3bOH7SzL3Z9FyJwyWos8H/iDiLdg9H2dUCg==" length="25011861" />
+    </item>
+  </channel>
+</rss>
