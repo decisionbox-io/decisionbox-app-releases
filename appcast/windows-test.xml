@@ -4,10 +4,10 @@
     <title>DecisionBox for Windows</title>
     <item>
       <title>Version 1.0.1 (5)</title>
-      <pubDate>Sun, 06 Dec 2026 19:01:15 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 09:53:51 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-      <enclosure url="https://github.com/decisionbox-io/decisionbox-app-releases/releases/download/v1.0.1-5-test/DecisionBox-1.0.1-setup.exe" type="application/octet-stream" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="8TR/EJSvBwEIkx787LlqhULhOLQwlq7MJbgORmv1uurWg9C7Yq5HOsD+bwnHvI1z62C1AtpGKhuX4onYBJ8yBA==" length="13680025" />
+      <enclosure url="https://github.com/decisionbox-io/decisionbox-app-releases/releases/download/v1.0.1-5-test/DecisionBox-1.0.1-setup.exe" type="application/octet-stream" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="bb1sw4I829sdwRaCnS5TFl+oMoGLHARsVaUOfooKAroW9kaOZ4yQ+t82CTwd6aZVf3a2SyADrWYh2JCHpru/Bg==" length="13679845" />
     </item>
     <item>
       <title>Version 1.0.0 (4)</title>
