@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>DecisionBox for Windows</title>
+    <item>
+      <title>Version 1.1.0 (10)</title>
+      <pubDate>Mon, 21 Dec 2026 13:31:57 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/decisionbox-io/decisionbox-app-releases/releases/download/v1.1.0-10/DecisionBox-1.1.0-setup.exe" type="application/octet-stream" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="CbAO8G1A3n4VpKZgEAVbpF+RIMPGrfcZN7/LqXa2QLsigLUNrdFo1RfiHF0xx4vOTiwdrqZyJ1vllzpNtEz5Dg==" length="14605320" />
+    </item>
+  </channel>
+</rss>
