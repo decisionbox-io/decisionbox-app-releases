@@ -3,6 +3,13 @@
   <channel>
     <title>DecisionBox for Windows</title>
     <item>
+      <title>Version 1.2.0 (103)</title>
+      <pubDate>Sat, 02 Jan 2027 11:42:44 GMT</pubDate>
+      <sparkle:version>103</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/decisionbox-io/decisionbox-app-releases/releases/download/v1.2.0-103-test/DecisionBox-1.2.0-setup.exe" type="application/octet-stream" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="btoXR6aWlj9g9pAl6Vqo0C7M8g48tOlvNQz/rTMO5x1z+hRGlcRqNao/FFmuit6Mw08bBJjQUSTXhsVTRgMDDg==" length="14929224" />
+    </item>
+    <item>
       <title>Version 1.2.0 (102)</title>
       <pubDate>Sat, 02 Jan 2027 11:09:27 GMT</pubDate>
       <sparkle:version>102</sparkle:version>
